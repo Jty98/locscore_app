@@ -1,0 +1,488 @@
+{
+ "layer": "delivery_zones",
+ "biz_type": null,
+ "block_m": null,
+ "basis": "소상공인365 배달상권(배달 주문이 다른 상권보다 많은 곳), 2024-01 기준",
+ "items": [
+  {
+   "lon": 127.075192,
+   "lat": 37.620521,
+   "radius_m": 141.0,
+   "label": "태릉입구역4번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.077372,
+   "lat": 37.65086,
+   "radius_m": 78.0,
+   "label": "불암지구대",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.022958,
+   "lat": 37.631047,
+   "radius_m": 108.0,
+   "label": "서울수유초등학교",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.02454,
+   "lat": 37.639703,
+   "radius_m": 221.0,
+   "label": "수유역8번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.023928,
+   "lat": 37.635846,
+   "radius_m": 194.0,
+   "label": "수유역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.034957,
+   "lat": 37.647077,
+   "radius_m": 137.0,
+   "label": "쌍문역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.062513,
+   "lat": 37.657136,
+   "radius_m": 199.0,
+   "label": "노원역9번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.061698,
+   "lat": 37.653897,
+   "radius_m": 92.0,
+   "label": "노원역4번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.025095,
+   "lat": 37.500854,
+   "radius_m": 182.0,
+   "label": "강남역9번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.11421,
+   "lat": 37.651311,
+   "radius_m": 163.0,
+   "label": "별내고등학교",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.110466,
+   "lat": 37.729145,
+   "radius_m": 87.0,
+   "label": "고산대광로제비앙아파트후문 정류장",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.118217,
+   "lat": 37.708136,
+   "radius_m": 102.0,
+   "label": "남양주청학우편취급국",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.135931,
+   "lat": 37.411723,
+   "radius_m": 215.0,
+   "label": "야탑3동 행정복지센터",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.141437,
+   "lat": 37.436796,
+   "radius_m": 209.0,
+   "label": "수진역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.144516,
+   "lat": 37.44028,
+   "radius_m": 199.0,
+   "label": "신흥역3번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.158637,
+   "lat": 37.444533,
+   "radius_m": 247.0,
+   "label": "단대오거리역1번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.810886,
+   "lat": 37.48634,
+   "radius_m": 130.0,
+   "label": "역곡역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.812348,
+   "lat": 37.487705,
+   "radius_m": 178.0,
+   "label": "부천 역곡상상시장",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.802128,
+   "lat": 37.524776,
+   "radius_m": 202.0,
+   "label": "오정농협 정류장",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.805591,
+   "lat": 37.525164,
+   "radius_m": 166.0,
+   "label": "원종지구대",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.815429,
+   "lat": 37.527439,
+   "radius_m": 162.0,
+   "label": "부천제일시장 정류장",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.817679,
+   "lat": 37.527363,
+   "radius_m": 122.0,
+   "label": "부천고강동우체국",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.922036,
+   "lat": 37.55308,
+   "radius_m": 466.0,
+   "label": "홍대입구역9번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.917222,
+   "lat": 37.588168,
+   "radius_m": 145.0,
+   "label": "응암동 감자국 거리",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.919025,
+   "lat": 37.61935,
+   "radius_m": 190.0,
+   "label": "연신내역6번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.928173,
+   "lat": 37.481701,
+   "radius_m": 174.0,
+   "label": "신림역4번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.861467,
+   "lat": 37.526584,
+   "radius_m": 193.0,
+   "label": "목동역1번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.928718,
+   "lat": 37.486271,
+   "radius_m": 142.0,
+   "label": "신림역6번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.924464,
+   "lat": 37.491244,
+   "radius_m": 173.0,
+   "label": "보라매병원역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.929838,
+   "lat": 37.486909,
+   "radius_m": 154.0,
+   "label": "신림역7번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.93061,
+   "lat": 37.482708,
+   "radius_m": 92.0,
+   "label": "신림역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.908556,
+   "lat": 37.518242,
+   "radius_m": 169.0,
+   "label": "영등포역5번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.905463,
+   "lat": 37.520621,
+   "radius_m": 168.0,
+   "label": "영등포동주민센터",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.897177,
+   "lat": 37.525167,
+   "radius_m": 150.0,
+   "label": "영등포구청역5번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.905536,
+   "lat": 37.556011,
+   "radius_m": 266.0,
+   "label": "망원1동주민센터",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.919607,
+   "lat": 37.529494,
+   "radius_m": 178.0,
+   "label": "서울여의도광장우체국",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.917635,
+   "lat": 37.552884,
+   "radius_m": 181.0,
+   "label": "합정역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.925355,
+   "lat": 37.560812,
+   "radius_m": 320.0,
+   "label": "홍대입구역3번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.930579,
+   "lat": 37.499653,
+   "radius_m": 156.0,
+   "label": "신대방삼거리역1번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.811778,
+   "lat": 37.572069,
+   "radius_m": 153.0,
+   "label": "방신재래시장",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.897957,
+   "lat": 37.483447,
+   "radius_m": 345.0,
+   "label": "구로디지털단지역",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.884364,
+   "lat": 37.481859,
+   "radius_m": 99.0,
+   "label": "가산디지털단지역3번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.884527,
+   "lat": 37.490604,
+   "radius_m": 203.0,
+   "label": "서울구로4동우체국",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.894647,
+   "lat": 37.514238,
+   "radius_m": 137.0,
+   "label": "서울문래동우체국",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.874271,
+   "lat": 37.524133,
+   "radius_m": 213.0,
+   "label": "오목교역8번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.879355,
+   "lat": 37.536331,
+   "radius_m": 95.0,
+   "label": "목1지구대",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.865944,
+   "lat": 37.548876,
+   "radius_m": 148.0,
+   "label": "등촌역4번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.902233,
+   "lat": 37.453863,
+   "radius_m": 142.0,
+   "label": "시흥1동주민센터",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.904037,
+   "lat": 37.517864,
+   "radius_m": 184.0,
+   "label": "영등포우체국",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.159454,
+   "lat": 37.452261,
+   "radius_m": 181.0,
+   "label": "남한산성입구역4번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.16449,
+   "lat": 37.456811,
+   "radius_m": 117.0,
+   "label": "은행파출소",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.138424,
+   "lat": 37.466422,
+   "radius_m": 237.0,
+   "label": "남위례역3번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.955177,
+   "lat": 37.404202,
+   "radius_m": 187.0,
+   "label": "성원아파트입구 정류장",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.866041,
+   "lat": 37.474417,
+   "radius_m": 90.0,
+   "label": "철산역2번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.868897,
+   "lat": 37.47681,
+   "radius_m": 66.0,
+   "label": "철산역3번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.868773,
+   "lat": 37.475013,
+   "radius_m": 158.0,
+   "label": "철산역1번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.811737,
+   "lat": 37.484852,
+   "radius_m": 78.0,
+   "label": "역곡역1번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 126.811527,
+   "lat": 37.48337,
+   "radius_m": 151.0,
+   "label": "괴안119안전센터",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.126149,
+   "lat": 37.411654,
+   "radius_m": 215.0,
+   "label": "야탑역3번 출구",
+   "value": null,
+   "n": null
+  },
+  {
+   "lon": 127.130128,
+   "lat": 37.411177,
+   "radius_m": 171.0,
+   "label": "야탑역2번 출구",
+   "value": null,
+   "n": null
+  }
+ ]
+}

@@ -1,0 +1,1169 @@
+{
+  "location": {
+    "method": "위경도",
+    "matched": null,
+    "site_key": null,
+    "lon": 127.0568,
+    "lat": 37.6542,
+    "input": "37.6542,127.0568",
+    "site_distance_m": null,
+    "address": null,
+    "address_distance_m": null,
+    "jibun": null
+  },
+  "region": null,
+  "site": {
+    "site_key": null,
+    "found": false,
+    "closed_5y": null,
+    "active_now": null,
+    "last_close": null,
+    "closed_biz": null,
+    "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+    "p_survive_3y": null,
+    "score": null,
+    "change_pp": null,
+    "big_site": null
+  },
+  "area": {
+    "landuse": null,
+    "age": null,
+    "covid": null
+  },
+  "results": [
+    {
+      "biz_type": "cafe",
+      "biz_name": "카페",
+      "headline": {
+        "score": 74.0,
+        "p_survive_3y": 0.6964,
+        "grade": "유리",
+        "basis": "주변 평균(같은 자리 이력 모름)",
+        "vs_typical_pp": null
+      },
+      "score": 74.0,
+      "p_survive_3y": 0.6964,
+      "factors": [
+        {
+          "kind": "강점",
+          "text": "주변 인구·직장·학교 등 수요 여건이 유리한 편",
+          "effect_pp": 2.1,
+          "group": "수요"
+        },
+        {
+          "kind": "강점",
+          "text": "주변 음식점 상권의 규모·성숙도가 유리한 편",
+          "effect_pp": 1.1,
+          "group": "클러스터"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-10-m2l-90efcd-r7",
+      "data_date": "2026-12-10",
+      "location": null,
+      "site": {
+        "site_key": null,
+        "found": false,
+        "closed_5y": null,
+        "active_now": null,
+        "last_close": null,
+        "closed_biz": null,
+        "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+        "p_survive_3y": null,
+        "score": null,
+        "change_pp": null,
+        "big_site": null
+      },
+      "access": null,
+      "biz_typical_p": 0.6447,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "가까우면 불리",
+        "diff_pp": 8.6,
+        "diff_lo_pp": 6.8,
+        "diff_hi_pp": 10.3,
+        "diff_raw_pp": 8.2,
+        "bands": [
+          {
+            "band": "300m 안",
+            "lo": 0,
+            "hi": 299,
+            "closed_3y": 0.3356,
+            "n": 25479
+          },
+          {
+            "band": "300m~500m",
+            "lo": 300,
+            "hi": 499,
+            "closed_3y": 0.3316,
+            "n": 14921
+          },
+          {
+            "band": "500m~900m",
+            "lo": 500,
+            "hi": 899,
+            "closed_3y": 0.3283,
+            "n": 17459
+          },
+          {
+            "band": "900m~2km",
+            "lo": 900,
+            "hi": 1999,
+            "closed_3y": 0.3006,
+            "n": 15623
+          },
+          {
+            "band": "2km 넘게",
+            "lo": 2000,
+            "hi": null,
+            "closed_3y": 0.254,
+            "n": 18222
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 0,
+        "position": "가까운 편",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "snack",
+      "biz_name": "분식",
+      "headline": {
+        "score": 67.8,
+        "p_survive_3y": 0.6643,
+        "grade": "유리",
+        "basis": "주변 평균(같은 자리 이력 모름)",
+        "vs_typical_pp": null
+      },
+      "score": 67.8,
+      "p_survive_3y": 0.6643,
+      "factors": [
+        {
+          "kind": "강점",
+          "text": "주변 인구·직장·학교 등 수요 여건이 유리한 편",
+          "effect_pp": 2.5,
+          "group": "수요"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-10-m2l-90efcd-r7",
+      "data_date": "2026-12-10",
+      "location": null,
+      "site": {
+        "site_key": null,
+        "found": false,
+        "closed_5y": null,
+        "active_now": null,
+        "last_close": null,
+        "closed_biz": null,
+        "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+        "p_survive_3y": null,
+        "score": null,
+        "change_pp": null,
+        "big_site": null
+      },
+      "access": null,
+      "biz_typical_p": 0.6311,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "차이 뚜렷하지 않음",
+        "diff_pp": -0.6,
+        "diff_lo_pp": -2.5,
+        "diff_hi_pp": 1.4,
+        "diff_raw_pp": 2.5,
+        "bands": [
+          {
+            "band": "300m 안",
+            "lo": 0,
+            "hi": 299,
+            "closed_3y": 0.3377,
+            "n": 7990
+          },
+          {
+            "band": "300m~500m",
+            "lo": 300,
+            "hi": 499,
+            "closed_3y": 0.3391,
+            "n": 4601
+          },
+          {
+            "band": "500m~800m",
+            "lo": 500,
+            "hi": 799,
+            "closed_3y": 0.348,
+            "n": 4060
+          },
+          {
+            "band": "800m~1.7km",
+            "lo": 800,
+            "hi": 1699,
+            "closed_3y": 0.3214,
+            "n": 4583
+          },
+          {
+            "band": "1.7km 넘게",
+            "lo": 1700,
+            "hi": null,
+            "closed_3y": 0.3131,
+            "n": 5135
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 0,
+        "position": "가까운 편",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "pharmacies",
+      "biz_name": "약국",
+      "headline": {
+        "score": 57.2,
+        "p_survive_3y": 0.8546,
+        "grade": "보통",
+        "basis": "보통 크기(50㎡) 가게 기준 · 같은 자리 이력 미반영",
+        "vs_typical_pp": null
+      },
+      "score": 57.2,
+      "p_survive_3y": 0.8546,
+      "factors": [
+        {
+          "kind": "약점",
+          "text": "주변 상권(서비스 가게·음식점)의 규모·성숙도가 불리한 편",
+          "effect_pp": -1.3,
+          "group": "클러스터"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-13-svc-m2-90efcd-r2",
+      "data_date": "2026-12-13",
+      "location": null,
+      "site": null,
+      "access": null,
+      "biz_typical_p": 0.8485,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "가까우면 유리",
+        "diff_pp": -4.9,
+        "diff_lo_pp": -7.9,
+        "diff_hi_pp": -1.8,
+        "diff_raw_pp": -4.1,
+        "bands": [
+          {
+            "band": "200m 안",
+            "lo": 0,
+            "hi": 199,
+            "closed_3y": 0.1771,
+            "n": 2327
+          },
+          {
+            "band": "200m~400m",
+            "lo": 200,
+            "hi": 399,
+            "closed_3y": 0.206,
+            "n": 1830
+          },
+          {
+            "band": "400m~700m",
+            "lo": 400,
+            "hi": 699,
+            "closed_3y": 0.2034,
+            "n": 1529
+          },
+          {
+            "band": "700m~1.4km",
+            "lo": 700,
+            "hi": 1399,
+            "closed_3y": 0.2226,
+            "n": 1523
+          },
+          {
+            "band": "1.4km 넘게",
+            "lo": 1400,
+            "hi": null,
+            "closed_3y": 0.2176,
+            "n": 1714
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 1,
+        "position": "보통",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "karaoke_rooms",
+      "biz_name": "노래연습장",
+      "headline": {
+        "score": 57.7,
+        "p_survive_3y": 0.954,
+        "grade": "보통",
+        "basis": "보통 크기(148㎡) 가게 기준 · 같은 자리 이력 미반영",
+        "vs_typical_pp": null
+      },
+      "score": 57.7,
+      "p_survive_3y": 0.954,
+      "factors": [],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-13-svc-m2-90efcd-r2",
+      "data_date": "2026-12-13",
+      "location": null,
+      "site": null,
+      "access": null,
+      "biz_typical_p": 0.9511,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "차이 뚜렷하지 않음",
+        "diff_pp": -1.0,
+        "diff_lo_pp": -4.0,
+        "diff_hi_pp": 1.9,
+        "diff_raw_pp": 0.2,
+        "bands": [
+          {
+            "band": "200m 안",
+            "lo": 0,
+            "hi": 199,
+            "closed_3y": 0.0816,
+            "n": 1360
+          },
+          {
+            "band": "200m~400m",
+            "lo": 200,
+            "hi": 399,
+            "closed_3y": 0.0736,
+            "n": 1168
+          },
+          {
+            "band": "400m~700m",
+            "lo": 400,
+            "hi": 699,
+            "closed_3y": 0.0778,
+            "n": 836
+          },
+          {
+            "band": "700m~1.7km",
+            "lo": 700,
+            "hi": 1699,
+            "closed_3y": 0.0699,
+            "n": 1102
+          },
+          {
+            "band": "1.7km 넘게",
+            "lo": 1700,
+            "hi": null,
+            "closed_3y": 0.0791,
+            "n": 1074
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 1,
+        "position": "보통",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "western",
+      "biz_name": "양식",
+      "headline": {
+        "score": 38.5,
+        "p_survive_3y": 0.6441,
+        "grade": "불리",
+        "basis": "주변 평균(같은 자리 이력 모름)",
+        "vs_typical_pp": null
+      },
+      "score": 38.5,
+      "p_survive_3y": 0.6441,
+      "factors": [
+        {
+          "kind": "강점",
+          "text": "주변 인구·직장·학교 등 수요 여건이 유리한 편",
+          "effect_pp": 2.3,
+          "group": "수요"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-10-m2l-90efcd-r7",
+      "data_date": "2026-12-10",
+      "location": null,
+      "site": {
+        "site_key": null,
+        "found": false,
+        "closed_5y": null,
+        "active_now": null,
+        "last_close": null,
+        "closed_biz": null,
+        "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+        "p_survive_3y": null,
+        "score": null,
+        "change_pp": null,
+        "big_site": null
+      },
+      "access": null,
+      "biz_typical_p": 0.6684,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "가까우면 불리",
+        "diff_pp": 4.5,
+        "diff_lo_pp": 1.2,
+        "diff_hi_pp": 7.9,
+        "diff_raw_pp": 8.9,
+        "bands": [
+          {
+            "band": "200m 안",
+            "lo": 0,
+            "hi": 199,
+            "closed_3y": 0.3205,
+            "n": 4983
+          },
+          {
+            "band": "200m~400m",
+            "lo": 200,
+            "hi": 399,
+            "closed_3y": 0.2902,
+            "n": 5221
+          },
+          {
+            "band": "400m~700m",
+            "lo": 400,
+            "hi": 699,
+            "closed_3y": 0.3094,
+            "n": 4903
+          },
+          {
+            "band": "700m~1.5km",
+            "lo": 700,
+            "hi": 1499,
+            "closed_3y": 0.2971,
+            "n": 4497
+          },
+          {
+            "band": "1.5km 넘게",
+            "lo": 1500,
+            "hi": null,
+            "closed_3y": 0.2317,
+            "n": 4705
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 1,
+        "position": "보통",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "chicken_pub",
+      "biz_name": "치킨·호프",
+      "headline": {
+        "score": 31.6,
+        "p_survive_3y": 0.6482,
+        "grade": "불리",
+        "basis": "주변 평균(같은 자리 이력 모름)",
+        "vs_typical_pp": null
+      },
+      "score": 31.6,
+      "p_survive_3y": 0.6482,
+      "factors": [
+        {
+          "kind": "강점",
+          "text": "주변 인구·직장·학교 등 수요 여건이 유리한 편",
+          "effect_pp": 1.9,
+          "group": "수요"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-10-m2l-90efcd-r7",
+      "data_date": "2026-12-10",
+      "location": null,
+      "site": {
+        "site_key": null,
+        "found": false,
+        "closed_5y": null,
+        "active_now": null,
+        "last_close": null,
+        "closed_biz": null,
+        "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+        "p_survive_3y": null,
+        "score": null,
+        "change_pp": null,
+        "big_site": null
+      },
+      "access": null,
+      "biz_typical_p": 0.6856,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "차이 뚜렷하지 않음",
+        "diff_pp": 1.7,
+        "diff_lo_pp": -1.4,
+        "diff_hi_pp": 4.7,
+        "diff_raw_pp": 4.0,
+        "bands": [
+          {
+            "band": "300m 안",
+            "lo": 0,
+            "hi": 299,
+            "closed_3y": 0.2795,
+            "n": 11096
+          },
+          {
+            "band": "300m~500m",
+            "lo": 300,
+            "hi": 499,
+            "closed_3y": 0.2871,
+            "n": 7388
+          },
+          {
+            "band": "500m~900m",
+            "lo": 500,
+            "hi": 899,
+            "closed_3y": 0.2766,
+            "n": 8368
+          },
+          {
+            "band": "900m~1.9km",
+            "lo": 900,
+            "hi": 1899,
+            "closed_3y": 0.2578,
+            "n": 7820
+          },
+          {
+            "band": "1.9km 넘게",
+            "lo": 1900,
+            "hi": null,
+            "closed_3y": 0.2397,
+            "n": 8326
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 0,
+        "position": "가까운 편",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "japanese",
+      "biz_name": "일식",
+      "headline": {
+        "score": 32.4,
+        "p_survive_3y": 0.6656,
+        "grade": "불리",
+        "basis": "주변 평균(같은 자리 이력 모름)",
+        "vs_typical_pp": null
+      },
+      "score": 32.4,
+      "p_survive_3y": 0.6656,
+      "factors": [
+        {
+          "kind": "강점",
+          "text": "주변 인구·직장·학교 등 수요 여건이 유리한 편",
+          "effect_pp": 2.2,
+          "group": "수요"
+        },
+        {
+          "kind": "강점",
+          "text": "주변 업종 구성이 이 업종과 잘 맞는 편",
+          "effect_pp": 1.2,
+          "group": "업종 구성"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-10-m2l-90efcd-r7",
+      "data_date": "2026-12-10",
+      "location": null,
+      "site": {
+        "site_key": null,
+        "found": false,
+        "closed_5y": null,
+        "active_now": null,
+        "last_close": null,
+        "closed_biz": null,
+        "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+        "p_survive_3y": null,
+        "score": null,
+        "change_pp": null,
+        "big_site": null
+      },
+      "access": null,
+      "biz_typical_p": 0.7024,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "차이 뚜렷하지 않음",
+        "diff_pp": -3.1,
+        "diff_lo_pp": -6.8,
+        "diff_hi_pp": 0.6,
+        "diff_raw_pp": -0.4,
+        "bands": [
+          {
+            "band": "200m 안",
+            "lo": 0,
+            "hi": 199,
+            "closed_3y": 0.2609,
+            "n": 3687
+          },
+          {
+            "band": "200m~400m",
+            "lo": 200,
+            "hi": 399,
+            "closed_3y": 0.2712,
+            "n": 3543
+          },
+          {
+            "band": "400m~600m",
+            "lo": 400,
+            "hi": 599,
+            "closed_3y": 0.2751,
+            "n": 2214
+          },
+          {
+            "band": "600m~1.1km",
+            "lo": 600,
+            "hi": 1099,
+            "closed_3y": 0.2683,
+            "n": 2382
+          },
+          {
+            "band": "1.1km 넘게",
+            "lo": 1100,
+            "hi": null,
+            "closed_3y": 0.2649,
+            "n": 2926
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 1,
+        "position": "보통",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "chinese",
+      "biz_name": "중식",
+      "headline": {
+        "score": 29.5,
+        "p_survive_3y": 0.6922,
+        "grade": "불리",
+        "basis": "주변 평균(같은 자리 이력 모름)",
+        "vs_typical_pp": null
+      },
+      "score": 29.5,
+      "p_survive_3y": 0.6922,
+      "factors": [
+        {
+          "kind": "강점",
+          "text": "주변 인구·직장·학교 등 수요 여건이 유리한 편",
+          "effect_pp": 1.4,
+          "group": "수요"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-10-m2l-90efcd-r7",
+      "data_date": "2026-12-10",
+      "location": null,
+      "site": {
+        "site_key": null,
+        "found": false,
+        "closed_5y": null,
+        "active_now": null,
+        "last_close": null,
+        "closed_biz": null,
+        "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+        "p_survive_3y": null,
+        "score": null,
+        "change_pp": null,
+        "big_site": null
+      },
+      "access": null,
+      "biz_typical_p": 0.7368,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "가까우면 불리",
+        "diff_pp": 6.7,
+        "diff_lo_pp": 3.5,
+        "diff_hi_pp": 9.8,
+        "diff_raw_pp": 8.1,
+        "bands": [
+          {
+            "band": "200m 안",
+            "lo": 0,
+            "hi": 199,
+            "closed_3y": 0.2451,
+            "n": 2619
+          },
+          {
+            "band": "200m~500m",
+            "lo": 200,
+            "hi": 499,
+            "closed_3y": 0.243,
+            "n": 3341
+          },
+          {
+            "band": "500m~800m",
+            "lo": 500,
+            "hi": 799,
+            "closed_3y": 0.2501,
+            "n": 1859
+          },
+          {
+            "band": "800m~2km",
+            "lo": 800,
+            "hi": 1999,
+            "closed_3y": 0.22,
+            "n": 2459
+          },
+          {
+            "band": "2km 넘게",
+            "lo": 2000,
+            "hi": null,
+            "closed_3y": 0.1637,
+            "n": 2560
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 1,
+        "position": "보통",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    },
+    {
+      "biz_type": "korean",
+      "biz_name": "한식",
+      "headline": {
+        "score": 18.4,
+        "p_survive_3y": 0.597,
+        "grade": "매우 불리",
+        "basis": "주변 평균(같은 자리 이력 모름)",
+        "vs_typical_pp": null
+      },
+      "score": 18.4,
+      "p_survive_3y": 0.597,
+      "factors": [
+        {
+          "kind": "강점",
+          "text": "주변 인구·직장·학교 등 수요 여건이 유리한 편",
+          "effect_pp": 2.6,
+          "group": "수요"
+        }
+      ],
+      "grid_id": "9609_19617",
+      "n_cells_used": 5,
+      "model_version": "2026-12-10-m2l-90efcd-r7",
+      "data_date": "2026-12-10",
+      "location": null,
+      "site": {
+        "site_key": null,
+        "found": false,
+        "closed_5y": null,
+        "active_now": null,
+        "last_close": null,
+        "closed_biz": null,
+        "note": "필지를 정하지 못함(같은 자리 이력 미반영)",
+        "p_survive_3y": null,
+        "score": null,
+        "change_pp": null,
+        "big_site": null
+      },
+      "access": null,
+      "biz_typical_p": 0.6741,
+      "area": {
+        "landuse": {
+          "label": "주거·상가 혼합",
+          "shares": {
+            "주거": 0.395,
+            "업무": 0.144,
+            "상가": 0.33,
+            "공장·창고": 0.001,
+            "기타": 0.13
+          },
+          "basis": "반경 500m 건물 연면적 (건축물대장 2026-10-31)"
+        },
+        "age": {
+          "shares": {
+            "0~19세": 0.13,
+            "20~39세": 0.26,
+            "40~59세": 0.323,
+            "60세 이상": 0.288
+          },
+          "basis": "반경 1.5km 거주 인구 (통계청 2024년)"
+        },
+        "covid": {
+          "level": 2,
+          "label": "비슷",
+          "ratio": 1.08,
+          "basis": "반경 1km 음식점의 2020-03~2022-04 폐업(같은 업종·시도 기대 대비) ÷ 평소(2017-03~2020-02) 같은 비율"
+        }
+      },
+      "biz_base": null,
+      "rank_in_sido": null,
+      "large_store": {
+        "verdict": "가까우면 불리",
+        "diff_pp": 2.1,
+        "diff_lo_pp": 1.3,
+        "diff_hi_pp": 2.9,
+        "diff_raw_pp": 3.9,
+        "bands": [
+          {
+            "band": "300m 안",
+            "lo": 0,
+            "hi": 299,
+            "closed_3y": 0.3036,
+            "n": 42048
+          },
+          {
+            "band": "300m~500m",
+            "lo": 300,
+            "hi": 499,
+            "closed_3y": 0.3032,
+            "n": 25603
+          },
+          {
+            "band": "500m~1km",
+            "lo": 500,
+            "hi": 999,
+            "closed_3y": 0.303,
+            "n": 34020
+          },
+          {
+            "band": "1km~3km",
+            "lo": 1000,
+            "hi": 2999,
+            "closed_3y": 0.2832,
+            "n": 31342
+          },
+          {
+            "band": "3km 넘게",
+            "lo": 3000,
+            "hi": null,
+            "closed_3y": 0.2649,
+            "n": 32699
+          }
+        ],
+        "nearest": {
+          "name": "롯데백화점 노원점",
+          "kind": "복합쇼핑몰",
+          "area_m2": 48227,
+          "distance_m": 255,
+          "lon": 127.061078,
+          "lat": 37.655144
+        },
+        "n_within_1km": 5,
+        "band_index": 0,
+        "position": "가까운 편",
+        "basis": "라벨 B, 2015~2021 개업, 면적 있는 가게. 개업 때 영업 중이던 가장 가까운 대규모점포 거리 5등분(100m 단위) 구간별 3년 폐업률. 판정 = 가장 가까운 구간 − 가장 먼 구간 폐업률 차이를 시·도 안에서 구해 가중 평균, 95% 구간이 0 을 넘지 않고 2%p 이상. 관찰된 경향(원인 아님). 대규모점포 목록은 인허가 '영업/정상'·좌표 있는 것"
+      }
+    }
+  ],
+  "missing": [],
+  "facts": {
+    "available": false,
+    "radius_m": 300,
+    "data_date": "2026-12-13",
+    "grid_id": "9609_19617",
+    "items": []
+  },
+  "model_version": "2026-12-10-m2l-90efcd-r7",
+  "data_date": "2026-12-10"
+}

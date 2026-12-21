@@ -1,0 +1,29 @@
+{
+  // F5(실행) 때 env/dev.json(지도 키·API 주소)을 자동으로 넣는다. 키 파일 자체는 커밋하지 않는다.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "locscore (debug)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": ["--dart-define-from-file=env/dev.json"]
+    },
+    {
+      "name": "locscore (release)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "program": "lib/main.dart",
+      "args": ["--dart-define-from-file=env/dev.json"]
+    },
+    {
+      "name": "locscore (web)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "args": ["--dart-define-from-file=env/dev.json"]
+    }
+  ]
+}

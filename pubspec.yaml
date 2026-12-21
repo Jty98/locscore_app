@@ -1,0 +1,50 @@
+name: locscore_app
+description: "창업 입지 3년 생존 점수 — iOS·Android·웹"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  dio: ^5.11.1
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_naver_map: ^1.4.4
+  flutter_riverpod: ^3.5.0
+  flutter_web_plugins:
+    sdk: flutter
+  geolocator: ^14.2.0
+  go_router: ^18.2.0
+  image: ^4.13.1
+  image_picker: ^1.2.4
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.6
+  web: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.5
+  shared_preferences_platform_interface: ^2.4.2
+
+flutter:
+  uses-material-design: true
+
+  # 모든 기기에서 같은 글꼴 → 글자 폭·비율이 같다(iOS·Android·웹). Pretendard 를 줄인 판, assets/fonts/README.md
+  fonts:
+    - family: LocscoreSans
+      fonts:
+        - asset: assets/fonts/LocscoreSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/LocscoreSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/LocscoreSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/LocscoreSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/LocscoreSans-ExtraBold.ttf
+          weight: 800

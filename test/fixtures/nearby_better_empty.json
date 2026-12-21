@@ -1,0 +1,20 @@
+{
+    "biz_type": "karaoke_rooms",
+    "biz_name": "노래연습장",
+    "location": {
+        "method": "위경도",
+        "matched": "노원구|상계동 205-4",
+        "site_key": "노원구|상계동 205-4",
+        "lon": 127.063523,
+        "lat": 37.649166,
+        "input": "37.649166,127.063523",
+        "site_distance_m": 0.0,
+        "address": "서울특별시 노원구 동일로214길 32",
+        "address_distance_m": 0.0,
+        "jibun": "서울특별시 노원구 상계동 205-4"
+    },
+    "base_p_survive_3y": 0.9616,
+    "radius_m": 200,
+    "basis": "반경 200m 안 같은 업종 칸 중 생존 확률이 1%p 이상 높고 50m 안에 도로명주소가 있는 곳, 서로 200m 이상. 같은 자리 이력 넣기 전 값",
+    "items": []
+}
