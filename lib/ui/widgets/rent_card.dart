@@ -5,7 +5,7 @@ import '../../domain/entities/rent.dart';
 import 'section_card.dart';
 
 /// 상가 임대료 참고(한국부동산원 임대동향조사). 상권 평균이며 점수와 무관하다.
-/// "이 가게 임대료는 ○원"처럼 단정하지 않는다 — 면적을 곱한 월세도 만들지 않는다(가이드 7-7).
+/// "이 가게 임대료는 ○원"처럼 단정하지 않는다 — 면적을 곱한 월세도 만들지 않는다.
 class RentCard extends StatefulWidget {
   const RentCard({super.key, required this.rent});
 

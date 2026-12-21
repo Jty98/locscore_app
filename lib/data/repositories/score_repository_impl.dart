@@ -158,7 +158,7 @@ class _EndpointMissing implements Exception {
   const _EndpointMissing();
 }
 
-/// HTTP 오류 → 앱 Failure (가이드 9장).
+/// HTTP 오류 → 앱 Failure.
 Failure mapDioError(DioException e) {
   final res = e.response;
   if (res == null) return const NetworkFailure();

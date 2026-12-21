@@ -1,4 +1,4 @@
-/// 앱이 다루는 오류 종류(가이드 9장). 순수 Dart.
+/// 앱이 다루는 오류 종류. 순수 Dart.
 sealed class Failure implements Exception {
   const Failure(this.message);
 

@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 
-// 층 의존 규칙(가이드 4-1): ui → presentation → domain ← data, 모두 → core·util.
+// 층 의존 규칙: ui → presentation → domain ← data, 모두 → core·util.
 // domain 은 순수 Dart(Flutter·dio 금지). ui 는 data 를 직접 부르지 않는다.
 
 final _import = RegExp(r'''^import\s+['"]([^'"]+)['"]''', multiLine: true);

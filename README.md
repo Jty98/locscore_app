@@ -1,33 +1,33 @@
 # locscore_app
 
-창업할 자리를 고르면, 공공데이터로 추정한 **업종별 3년 생존 확률**을 보여 주는 앱입니다.
-iOS · Android · 웹에서 하나의 Flutter 코드로 동작합니다.
+창업할 자리를 찍으면, 거기서 어떤 업종이 3년 동안 살아남을 확률이 얼마나 되는지 보여 주는 앱이에요.
+공공데이터로 추정한 값이고, Flutter 하나로 iOS · Android · 웹을 같이 만들었어요.
 
-## 주요 기능
+## 이런 걸 할 수 있어요
 
-- **한 곳 보기**: 주소 검색·지도 탭·내 위치로 자리를 고르면, 그 자리의 업종별 생존 확률과 업종 평균 대비 차이를 보여 줍니다.
-- **업종 상세**: 등급 막대, 강점·약점, 주변 같은 업종 밀집도, 가게 크기별 폐업률, 대형점포와의 거리, 근처의 더 유리한 자리를 볼 수 있습니다.
-- **여러 곳 비교**: 2~5곳을 담아 업종별로 어느 자리가 나은지 순위로 비교합니다.
-- **지도 레이어**: 배달 상권, 업종에 유리한 구역, 지역 평균 폐업률을 지도 위에 표시합니다.
-- **내 업종·즐겨찾기·가게 크기**: 기기에 저장해 두고, 다음 조회에 바로 반영합니다.
+- **한 곳 보기**: 주소를 치거나 지도를 누르면 그 자리의 업종별 생존 확률이 나와요. 업종 평균보다 높은지 낮은지도 같이 보여요.
+- **업종 상세**: 등급, 강점·약점, 주변에 같은 업종이 얼마나 몰려 있는지, 가게 크기별 폐업률, 대형점포까지 거리, 근처에 더 나은 자리까지 볼 수 있어요.
+- **여러 곳 비교**: 후보 자리를 2~5곳 담으면 업종별로 어디가 제일 나은지 순위를 매겨 줘요.
+- **지도 레이어**: 배달 많은 상권, 업종에 유리한 구역, 지역 평균 폐업률을 지도 위에 띄워요.
+- **내 업종·즐겨찾기·가게 크기**: 한 번 정해 두면 기기에 저장돼서 다음에 바로 써요.
 
-> 결과는 공공데이터로 추정한 참고용입니다. 임대료, 운영 방식 같은 요인은 반영되지 않습니다.
+> 참고용 추정치예요. 임대료나 운영 방식 같은 건 반영돼 있지 않아요.
 
-## 실행
+## 실행해 보기
 
 ```bash
-cp env/dev.example.json env/dev.json   # API_BASE, NAVER_MAP_CLIENT_ID 입력
+cp env/dev.example.json env/dev.json   # API_BASE, NAVER_MAP_CLIENT_ID 채우기
 flutter run -d chrome --dart-define-from-file=env/dev.json
 ```
 
-- 지도는 [네이버 지도 SDK](https://www.ncloud.com/product/applicationService/maps)를 씁니다. 키가 없어도 주소 검색은 됩니다.
-- 웹에서 지도를 띄우려면 네이버 클라우드 콘솔에 `http://localhost`를 등록해야 합니다. 포트는 넣지 않습니다.
+- 지도는 [네이버 지도 SDK](https://www.ncloud.com/product/applicationService/maps)를 써요. 키가 없어도 주소 검색은 돼요.
+- 웹에서 지도를 보려면 네이버 클라우드 콘솔에 `http://localhost`를 등록해 주세요. 포트는 빼고요.
 
-## 기술 스택
+## 쓴 기술
 
 Flutter · Riverpod · go_router · dio · flutter_naver_map
 
-## 구조
+## 폴더 구조
 
 ```
 lib/core          설정, 네트워크, 테마
@@ -37,11 +37,11 @@ lib/presentation  상태(Riverpod Notifier), 화면 문구
 lib/ui            화면, 위젯, 지도, 라우터
 ```
 
-레이어 간 의존 규칙은 `test/architecture_test.dart`가 검사합니다.
+레이어끼리 지켜야 할 의존 방향은 `test/architecture_test.dart`에서 검사해요.
 
-## 다른 앱에 모듈로 넣기
+## 다른 앱에 넣기
 
-`package:locscore_app/locscore.dart` 하나만 import하면 됩니다. 호스트 앱이 Riverpod을 쓰지 않아도 됩니다.
+`package:locscore_app/locscore.dart` 하나만 import하면 돼요. 호스트 앱이 Riverpod을 안 써도 괜찮아요.
 
 ```dart
 const config = LocscoreConfig(apiBase: 'https://…', naverMapClientId: '…');

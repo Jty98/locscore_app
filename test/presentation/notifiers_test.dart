@@ -90,7 +90,7 @@ void main() {
     expect((await c.read(detailProvider(args).future)).name, '카페');
   });
 
-  group('표시 문구(가이드 7장)', () {
+  group('표시 문구', () {
     test('업종 기본 폐업률·지역·받침', () async {
       final p = await FakeScoreRepository().compare(addr);
       final cafe = p.byCode('cafe')!;

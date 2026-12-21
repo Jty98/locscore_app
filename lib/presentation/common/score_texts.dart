@@ -11,7 +11,7 @@ import '../../domain/entities/site.dart';
 import '../../util/format.dart';
 import 'model_facts.dart';
 
-/// 화면 문구(가이드 7장 표시 규칙). 위젯은 이 문자열만 그린다.
+/// 화면 문구. 위젯은 이 문자열만 그린다.
 abstract final class ScoreTexts {
   /// "카페 보통 가게보다 −7.4%p" / 모르면 null
   static String? vsTypical(BizScore s) =>
