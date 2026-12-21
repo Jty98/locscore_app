@@ -54,9 +54,3 @@ GoRouter(routes: [
   ...locscoreRoutes(basePath: '/locscore', wrap: LocscoreScope.wrap),
 ]);
 ```
-
-## 테스트
-
-```bash
-flutter test
-```
